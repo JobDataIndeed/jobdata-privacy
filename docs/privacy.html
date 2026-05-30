@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JobData — Privacy Policy</title>
+  <style>
+    :root {
+      --text: #1a1a1a;
+      --muted: #555;
+      --border: #e5e5e5;
+      --accent: #008564;
+      --bg: #fafbfc;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--text);
+      background: var(--bg);
+    }
+
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+
+    header {
+      margin-bottom: 32px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 18px;
+      color: var(--accent);
+    }
+
+    p, li {
+      color: #333;
+    }
+
+    ul {
+      margin: 8px 0 16px;
+      padding-left: 1.25rem;
+    }
+
+    li + li { margin-top: 6px; }
+
+    a {
+      color: #164081;
+    }
+
+    .note {
+      margin-top: 32px;
+      padding: 14px 16px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #fff;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>JobData Privacy Policy</h1>
+      <p class="meta">Last updated: May 25, 2026 · Version 2.2.0</p>
+    </header>
+
+    <p>
+      JobData (“we”, “our”, “the extension”) is a browser extension that shows job metadata
+      on Indeed search and job pages. This policy explains what information the extension handles
+      and how it is used.
+    </p>
+
+    <p>
+      <strong>JobData is not affiliated with, endorsed by, or sponsored by Indeed.</strong>
+      Indeed is a trademark of Indeed, Inc.
+    </p>
+
+    <h2>Summary</h2>
+    <ul>
+      <li>JobData runs locally in your browser on supported Indeed websites.</li>
+      <li>We do <strong>not</strong> sell your personal data.</li>
+      <li>We do <strong>not</strong> operate a user account system for the extension.</li>
+      <li>We do <strong>not</strong> send your browsing history or Indeed activity to our own servers.</li>
+      <li>Settings and cached job metadata are stored on your device using Chrome’s local storage.</li>
+    </ul>
+
+    <h2>Information the extension processes</h2>
+    <p>When you use JobData on Indeed, the extension may read and display information that Indeed already shows or loads on the page, such as:</p>
+    <ul>
+      <li>Job listing identifiers (job keys)</li>
+      <li>Publish dates or relative posting times</li>
+      <li>Apply click counts, when Indeed provides them</li>
+      <li>Sponsored / urgent labels, when available</li>
+      <li>Company names visible on listings (for blocklist features)</li>
+    </ul>
+    <p>
+      This data is used only to render the JobData strip and related features on Indeed pages you visit.
+      It is not uploaded to our servers.
+    </p>
+
+    <h2>Information stored on your device</h2>
+    <p>JobData uses <code>chrome.storage.local</code> to save data only on your computer, including:</p>
+    <ul>
+      <li>Display settings (which stats to show, language preference)</li>
+      <li>Onboarding completion status</li>
+      <li>Cached job dates and stats seen during your browsing session</li>
+      <li>Companies on your blocklist</li>
+      <li>Job listings you have marked as viewed (for dimming)</li>
+      <li>Free-tier usage counters (daily date views, optional review bonus credits)</li>
+      <li>Premium entitlement status, if applicable</li>
+      <li>Review feedback you choose to submit inside the extension (stored locally unless you are redirected to the Chrome Web Store)</li>
+    </ul>
+    <p>You can remove this data by uninstalling the extension or clearing the extension’s storage in Chrome.</p>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li><strong>Storage</strong> — save your settings and cached job metadata locally.</li>
+      <li><strong>Host access to Indeed domains</strong> — run only on Indeed sites where JobData is designed to work (e.g. indeed.com, indeed.co.uk, indeed.de, indeed.fr, indeed.ca, indeed.com.au).</li>
+      <li><strong>Active tab</strong> — used in connection with normal extension behavior on pages you open.</li>
+    </ul>
+
+    <h2>How the extension reads Indeed data</h2>
+    <p>
+      JobData inspects job-related data that Indeed loads in your browser (for example from page content
+      or network responses on Indeed). This processing happens on your device. JobData does not change
+      your Indeed account or log in on your behalf.
+    </p>
+
+    <h2>Third parties</h2>
+    <ul>
+      <li><strong>Google Chrome Web Store</strong> — distributes the extension and may collect information according to Google’s policies when you install or review the extension.</li>
+      <li><strong>Indeed</strong> — the website you visit; Indeed’s own privacy policy applies to your use of Indeed.</li>
+      <li><strong>Payment processor (if you purchase Premium)</strong> — if paid features are offered, checkout may be handled by a third-party processor such as Stripe. Payment details are processed by that provider, not stored by JobData. We receive only what is needed to confirm your purchase (for example subscription status).</li>
+    </ul>
+
+    <h2>Analytics and tracking</h2>
+    <p>
+      JobData does not include third-party analytics or advertising trackers controlled by us.
+      We do not build advertising profiles from your job searches.
+    </p>
+
+    <h2>Data retention</h2>
+    <p>
+      Data stored by the extension remains on your device until you clear extension storage,
+      reset settings, or uninstall JobData. Cached job metadata may be updated or replaced as you browse Indeed.
+    </p>
+
+    <h2>Children</h2>
+    <p>
+      JobData is not directed at children under 13, and we do not knowingly collect personal information from children.
+    </p>
+
+    <h2>International users</h2>
+    <p>
+      The extension runs locally in your browser. If you use paid features, payment processing may involve
+      providers operating in other countries according to their terms and privacy policies.
+    </p>
+
+    <h2>Changes to this policy</h2>
+    <p>
+      We may update this page when the extension changes. The “Last updated” date at the top will be revised.
+      Continued use of JobData after changes means you accept the updated policy.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions about this policy or the extension:<br>
+      <a href="mailto:support@jobdata.app">support@jobdata.app</a>
+    </p>
+
+    <footer>
+      © 2026 JobData. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
